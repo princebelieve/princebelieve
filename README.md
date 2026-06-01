@@ -1,4 +1,4 @@
-# Hi, I'm Silas Believe Ibhadode 🚀
+# Hi, I'm Silas Believe Ibhadode 
 
 Full-Stack Engineer building real-time, data-driven web applications with focus on scalable backend systems, communication features, and media processing pipelines.
 
